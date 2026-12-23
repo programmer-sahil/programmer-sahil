@@ -14,17 +14,15 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-
     steps:
       - name: Generate snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          github_token: ${{ secrets.SNAKE_TOKEN || github.token }}
+          github_token: ${{ secrets.SNAKE_TOKEN }}
           outputs: |
-            dist/snake-light.svg?color_snake=#0F172A&color_dots=#EBEDF0,#BAE6FD,#38BDF8,#0284C7,#0C4A6E
-            dist/snake-dark.svg?color_snake=#F8FAFC&color_dots=#161B22,#0C4A6E,#0369A1,#0284C7,#38BDF8
-
+            dist/snake-green-light.svg?color_snake=#24292F&color_dots=#EBEDF0,#9BE9A8,#40C463,#30A14E,#216E39
+            dist/snake-green-dark.svg?color_snake=#F0F6FC&color_dots=#161B22,#0E4429,#006D32,#26A641,#39D353
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
