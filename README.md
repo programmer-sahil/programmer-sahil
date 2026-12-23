@@ -1,131 +1,92 @@
 <!-- ============================================================
-     SK SAHIL — GITHUB PROFILE README
+     SK SAHIL | GITHUB PROFILE README
      ============================================================ -->
 
 <div align="center">
 
 <img width="100%" src="https://github.com/user-attachments/assets/5c4cb6d4-b095-43e0-8a01-31754201ddb0" alt="SK Sahil Banner"/>
 
-</div>
-
----
-
-<div align="center">
-
-<!-- Animated typing SVG -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=800&color=00C2FF&center=true&vCenter=true&multiline=false&width=700&lines=Hi+there%2C+I%27m+SK+Sahil+%F0%9F%91%8B;Full+Stack+Developer+%7C+MERN+%7C+AI;Freelancer+%7C+Tutor+%7C+Investor;Code.+Create.+Believe." alt="Typing SVG" />
-</a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/🇩🇪-German%20University%20Student-0057A8?style=flat-square&labelColor=0057A8&color=FFCE00&logoColor=white"/>
-&nbsp;
-<img src="https://img.shields.io/badge/🌍-Freelance%20Developer-00C2FF?style=flat-square&color=00C2FF&labelColor=0d1117"/>
-&nbsp;
-<img src="https://img.shields.io/badge/📈-Investor-22c55e?style=flat-square&color=22c55e&labelColor=0d1117"/>
-
 <br/><br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/programmer-sahil/)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/code_scholar_eu/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://programmer-sahil.github.io/potfolio/)
+<!-- Animated headline -->
+<a href="https://programmer-sahil.github.io/potfolio/">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=30&duration=3200&pause=1200&color=0284C7&center=true&vCenter=true&width=760&height=60&lines=Hi%2C+I%27m+SK+Sahil;Full+Stack+Software+Developer;MERN+Stack+%C2%B7+Next.js+%C2%B7+Python;Working+with+a+Dubai-Based+Company" alt="SK Sahil, Full Stack Software Developer working with a Dubai-based company"/>
+</a>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge)](https://programmer-sahil.github.io/potfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge)](https://www.linkedin.com/in/programmer-sahil/)
+[![Instagram](https://img.shields.io/badge/Instagram-0F172A?style=for-the-badge)](https://www.instagram.com/code_scholar_eu/)
 
 </div>
 
 ---
 
-## ⚡ About Me
+## About Me
+
+<!-- To name your employer, replace "a Dubai-based company" below. -->
+
+I am a **Full Stack Software Developer** at **a Dubai-based company**, working across the frontend, backend and database layers of web applications. My core stack is MongoDB, Express.js, React and Node.js, alongside Python and Next.js.
+
+Before this role, I worked with freelance clients across Europe, Africa, Asia and the Americas, and taught programming to more than 300 students.
 
 ```ts
 const sahil = {
-  location   : "Germany 🇩🇪",
-  role       : ["Full Stack Developer", "Coding Tutor", "Freelancer", "Investor"],
-  stack      : ["MERN", "Python", "AI Frameworks", "Next.js", "Cloud"],
-  currently  : "Learning AI Frameworks · Next.js · Cloud Deployments ☁️",
-  clients    : ["🇩🇪 Europe", "🇺🇸 United States", "🌍 Africa", "🌏 Asia"],
-  motto      : "Code. Create. Believe.",
-  openTo     : ["Freelance Projects", "Collaborations", "Tutoring Sessions"],
+  role      : "Full Stack Software Developer",
+  company   : "Dubai-based company, UAE",
+  coreStack : ["MongoDB", "Express.js", "React", "Node.js"],
+  alsoUses  : ["Next.js", "Python", "MySQL"],
+  exploring : ["AI Frameworks", "Cloud Deployments"],
+  education : "IU International University, Germany",
+  motto     : "Code. Create. Believe.",
 };
 ```
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## Technical Skills
+
+| Area | Technologies |
+| :--- | :--- |
+| **Frontend** | ![React](https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-0F172A?style=for-the-badge&logo=nextdotjs&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![HTML5](https://img.shields.io/badge/HTML5-0F172A?style=for-the-badge&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-0F172A?style=for-the-badge&logo=css&logoColor=38BDF8) ![Bootstrap](https://img.shields.io/badge/Bootstrap-0F172A?style=for-the-badge&logo=bootstrap&logoColor=A78BFA) |
+| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E) ![Express.js](https://img.shields.io/badge/Express.js-0F172A?style=for-the-badge&logo=express&logoColor=white) |
+| **Databases** | ![MongoDB](https://img.shields.io/badge/MongoDB-0F172A?style=for-the-badge&logo=mongodb&logoColor=47A248) ![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=for-the-badge&logo=mysql&logoColor=38BDF8) |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=FFD43B) ![Java](https://img.shields.io/badge/Java-0F172A?style=for-the-badge&logo=openjdk&logoColor=ED8B00) ![C](https://img.shields.io/badge/C-0F172A?style=for-the-badge&logo=c&logoColor=A8B9CC) |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F05033) ![Linux](https://img.shields.io/badge/Linux-0F172A?style=for-the-badge&logo=linux&logoColor=FCC624) |
+
+---
+
+## Experience & Highlights
+
+| | |
+| :--- | :--- |
+| **Current Role** | Full Stack Software Developer at a Dubai-based company |
+| **10+ Live Projects** | MERN applications, AI systems and web platforms |
+| **300+ Students Taught** | Python, JavaScript and the MERN stack |
+| **International Collaboration** | Germany, United States, Kenya and India |
+| **Freelance Experience** | Clients across Europe, Africa, Asia and the Americas |
+| **Student Ambassador** | IU International University, Germany |
+
+---
+
+## GitHub Activity
 
 <div align="center">
 
-**Frontend**
+<!-- Animated contribution streak -->
+<img src="https://streak-stats.demolab.com?user=programmer-sahil&hide_border=true&border_radius=8&background=0F172A&ring=0284C7&fire=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8&stroke=334155" alt="GitHub contribution streak"/>
 
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-%23000000.svg?style=for-the-badge&logo=next.js&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+<br/><br/>
 
-**Backend & Database**
-
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Languages & Other Tools**
-
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+<!-- Animated contribution graph -->
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=programmer-sahil&bg_color=0F172A&color=CBD5E1&title_color=F8FAFC&line=0284C7&point=38BDF8&area=true&area_color=0284C7&hide_border=true&radius=8&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph"/>
 
 </div>
 
 ---
 
-## 🌟 Achievements & Highlights
+## Get in Touch
 
-<table align="center">
-  <tr>
-    <td align="center">🎓</td>
-    <td><b>300+ Students Taught</b> — Python · JavaScript · MERN Stack</td>
-  </tr>
-  <tr>
-    <td align="center">🚀</td>
-    <td><b>10+ Live Projects</b> — MERN · AI Systems · Web Platforms</td>
-  </tr>
-  <tr>
-    <td align="center">🌍</td>
-    <td><b>International Collaboration</b> — Germany · US · Kenya · India</td>
-  </tr>
-  <tr>
-    <td align="center">🎓</td>
-    <td><b>Student Ambassador</b> — IU International University 🇩🇪</td>
-  </tr>
-  <tr>
-    <td align="center">💼</td>
-    <td><b>Freelance Clients</b> across Europe · Africa · Asia · Americas</td>
-  </tr>
-</table>
+I am happy to connect about software development, technical collaboration and mentoring. The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/programmer-sahil/), and you can see my work in my [portfolio](https://programmer-sahil.github.io/potfolio/).
 
----
-
-## 🤝 Let's Work Together
-
-<div align="center">
-
-> 💬 *"Whether you need a robust web app, a personal coding tutor, or a reliable freelance developer — I'm your person."*
-
-[![Hire Me on LinkedIn](https://img.shields.io/badge/💼%20Hire%20Me-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/programmer-sahil/)
-[![DM on Instagram](https://img.shields.io/badge/📸%20DM%20Me-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/code_scholar_eu/)
-[![View Portfolio](https://img.shields.io/badge/🌐%20View-Portfolio-00C2FF?style=for-the-badge&logo=vercel&logoColor=white)](https://programmer-sahil.github.io/potfolio/)
-
-<br/>
-
-⭐ **Found my work helpful? Star a repo — it means the world!** ⭐
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00C2FF&height=100&section=footer&text=Code.%20Create.%20Believe.&fontSize=24&fontColor=ffffff&fontAlignY=70&animation=fadeIn" width="100%"/>
-
-</div>
+<!-- Animated footer -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0284C7&height=130&section=footer&text=Code.%20Create.%20Believe.&fontSize=24&fontColor=ffffff&fontAlignY=70&animation=fadeIn" alt="Code. Create. Believe."/>
