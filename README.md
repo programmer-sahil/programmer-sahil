@@ -83,6 +83,22 @@ const sahil = {
 </div>
 
 ---
+## Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/programmer-sahil/programmer-sahil/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/programmer-sahil/programmer-sahil/output/snake-light.svg"/>
+  <img width="100%" src="https://raw.githubusercontent.com/programmer-sahil/programmer-sahil/output/snake-light.svg" alt="Animated snake moving across my GitHub contribution graph"/>
+</picture>
+
+</div>
+
+---
+
+
+---
 
 ## Get in Touch
 
