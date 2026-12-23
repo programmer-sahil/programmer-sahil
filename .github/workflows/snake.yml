@@ -2,8 +2,8 @@ name: Generate Contribution Snake
 
 on:
   schedule:
-    - cron: "17 */12 * * *"   # every 12 hours
-  workflow_dispatch:           # lets you run it manually
+    - cron: "17 */12 * * *"
+  workflow_dispatch:
   push:
     branches: [main]
 
@@ -20,6 +20,7 @@ jobs:
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.SNAKE_TOKEN || github.token }}
           outputs: |
             dist/snake-light.svg?color_snake=#0F172A&color_dots=#EBEDF0,#BAE6FD,#38BDF8,#0284C7,#0C4A6E
             dist/snake-dark.svg?color_snake=#F8FAFC&color_dots=#161B22,#0C4A6E,#0369A1,#0284C7,#38BDF8
